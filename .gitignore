@@ -1,0 +1,61 @@
+
+# ------------
+# Core ignores (keep repo small, code-only)
+# ------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+*.egg-info/
+*.egg
+*.whl
+*.so
+
+# Virtual environments
+venv/
+venv_tmp/
+venv_nlp/
+.venv/
+.env/
+.env.*
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Data / checkpoints / artifacts
+checkpoints/
+src/checkpoints/
+data/processed/
+data/raw/
+data/statistics/
+processed_data/
+*.pkl
+*.npz
+*.bin
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.csv
+
+# Logs & results
+logs/
+src/logs/
+results/
+src/results/
+*.log
+training_history.json
+training_history.png
+translations_*.txt
+bleu_scores.json
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace

@@ -1,0 +1,29 @@
+# Core Dependencies
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Data Processing
+datasets>=2.14.0
+tokenizers>=0.13.0
+sentencepiece>=0.1.99
+
+# Utilities
+numpy>=1.24.0
+tqdm>=4.65.0
+pandas>=2.0.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Evaluation
+sacrebleu>=2.3.0  # BLEU score calculation (alternative)
+
+# Optional - For improvements
+tensorboard>=2.13.0  # Training visualization
+wandb>=0.15.0  # Experiment tracking (optional)
+
+# Development
+jupyter>=1.0.0
+ipython>=8.12.0
